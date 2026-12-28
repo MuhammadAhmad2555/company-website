@@ -1,8 +1,6 @@
 /* Only what the games home page adds to the ArcX9 design system in globals.css. */
 
 .games-word { font-family: var(--font-display), sans-serif; font-size: 21px; font-weight: 500; letter-spacing: -0.03em; color: var(--muted); }
-.games-company { margin-left: auto; padding: 9px 0; font-size: 13px; font-weight: 500; color: var(--muted); }
-.games-company:hover { color: var(--ink); }
 
 .hero.games-hero { min-height: 0; padding: 170px 0 80px; }
 .hero.games-hero h1 { margin-top: 0; font-size: clamp(42px, 6.6vw, 92px); }
