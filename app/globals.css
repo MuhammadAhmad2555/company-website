@@ -251,7 +251,9 @@ a:focus-visible, button:focus-visible {
   font-weight: 600; line-height: 0.98; letter-spacing: -0.045em;
   margin: 34px 0 28px;
 }
-.hero h1 .accent {
+/* On the animated span itself: Chrome does not paint a parent's clipped gradient through it. */
+.hero h1 .accent > span {
+  padding-bottom: 0.14em; margin-bottom: -0.14em; /* room for the tails of g, p and y */
   background: linear-gradient(92deg, var(--primary-2) 10%, var(--accent) 90%);
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: transparent;

@@ -2,12 +2,7 @@ import Navigation from './navigation';
 import { Wordmark } from './brand';
 import Motion from './motion';
 import HeroScene from './scene';
-
-/** Splits text into masked words for the staggered headline reveal. */
-function Words({ text, start, className = '' }: { text: string; start: number; className?: string }) {
-  const words = text.split(' ');
-  return <>{words.map((word, i) => <span key={`${word}-${i}`}><span className={`word ${className}`.trim()}><span style={{ '--i': start + i } as React.CSSProperties}>{word}</span></span>{i < words.length - 1 ? ' ' : ''}</span>)}</>;
-}
+import Words from './words';
 
 type IconName =
   | 'code' | 'cloud' | 'shield' | 'spark' | 'arrow' | 'layers' | 'pulse'

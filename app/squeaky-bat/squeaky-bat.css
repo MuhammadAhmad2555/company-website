@@ -1,0 +1,36 @@
+/* Only what the Squeaky Bat pages add to the ArcX9 design system in globals.css. */
+
+.sb-icon { border-radius: 10px; }
+
+.sb-hero { padding: 110px 0 70px; }
+.sb-hero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: center; gap: 5%; }
+.hero.sb-hero h1 { font-size: clamp(44px, 5.4vw, 80px); }
+.sb-cave { display: block; width: 100%; aspect-ratio: 13 / 15; max-height: 76svh; cursor: pointer; touch-action: manipulation; }
+
+.sb-world { min-height: 200px; }
+
+.sb-help .contact-inner p { margin-bottom: 0; }
+.sb-help a, .sb-legal a { color: var(--accent-2); text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
+
+.shell.sb-legal { max-width: 760px; padding: 150px 0 110px; }
+.sb-legal h1, .sb-legal h2 { font-family: var(--font-display), sans-serif; font-weight: 600; margin: 0; }
+.sb-legal h1 { font-size: clamp(40px, 6vw, 64px); line-height: 1.02; letter-spacing: -0.035em; }
+.sb-legal h2 { font-size: 24px; letter-spacing: -0.02em; margin-bottom: 14px; }
+.sb-legal section { margin-top: 44px; }
+.sb-legal p, .sb-legal li { font-size: 16px; line-height: 1.75; color: #c3c5d0; }
+.sb-legal p { margin: 0 0 14px; }
+.sb-legal ul { margin: 0 0 14px; padding-left: 20px; list-style: disc; }
+.sb-legal li + li { margin-top: 8px; }
+.sb-legal li::marker { color: var(--primary); }
+.sb-legal strong { color: var(--ink); font-weight: 600; }
+.sb-legal .sb-date { margin-top: 18px; font-size: 14px; color: var(--muted); }
+.sb-short {
+  margin-top: 36px; padding: 28px 30px 16px;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: linear-gradient(120deg, rgba(146,120,250,0.09), rgba(107,212,239,0.05));
+}
+
+@media (max-width: 760px) {
+  .sb-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .shell.sb-legal { padding: 116px 0 80px; }
+}

@@ -19,6 +19,14 @@
     {
       "pattern": "www.arcx9.com",
       "custom_domain": true
+    },
+    {
+      "pattern": "games.arcx9.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "squeakybat.games.arcx9.com",
+      "custom_domain": true
     }
   ]
 }
