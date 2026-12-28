@@ -570,6 +570,22 @@ a:focus-visible, button:focus-visible {
 .chip-3 { bottom: 14%; left: 6%; animation-delay: -5s; }
 @keyframes chip-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 
+/* ---------- category tabs ---------- */
+
+.tabs {
+  display: inline-flex; gap: 4px; margin-bottom: 28px; padding: 5px; max-width: 100%;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+  scroll-margin-top: 24px;
+}
+.tabs button {
+  min-height: 44px; padding: 0 24px; border: 0; border-radius: 999px;
+  background: none; color: var(--muted); cursor: pointer;
+  font-size: 14px; font-weight: 600; transition: background 0.2s, color 0.2s;
+}
+.tabs button:hover { color: var(--ink); }
+.tabs button[aria-selected="true"] { background: var(--primary); color: var(--on-primary); }
+.tabs button:focus-visible { border-radius: 999px; outline-offset: 2px; }
+
 /* ---------- websites ---------- */
 
 .sites-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }

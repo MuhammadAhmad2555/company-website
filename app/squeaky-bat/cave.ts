@@ -197,7 +197,8 @@ export function startCave(canvas: HTMLCanvasElement) {
     drawCrystal(t);
     for (const m of monsters) drawMonster(m, t);
     if (!still.matches) for (const s of squeaks) {
-      const r = (t - s.t) * speed;
+      // A squeak made during this very frame is a moment newer than t.
+      const r = Math.max(0, t - s.t) * speed;
       if (r > range) continue;
       ctx.strokeStyle = `rgba(185, 166, 255, ${1 - r / range})`;
       ctx.lineWidth = 0.12;

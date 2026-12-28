@@ -1,12 +1,10 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import { Wordmark } from '../brand';
 import Motion from '../motion';
-import icon from '../squeaky-bat/icon.png';
 import Words from '../words';
 import GamesHeader from './header';
+import SqueakyBatCard from './squeaky-bat-card';
 import { squeakyBatUrl } from './urls';
-import './games.css';
 
 const description = 'The home of ArcX9 games. Our first game, Squeaky Bat, is coming to Android.';
 
@@ -21,7 +19,6 @@ export const metadata: Metadata = {
 const links = [
   { href: '/', label: 'Home' },
   { href: squeakyBatUrl, label: 'Squeaky Bat' },
-  { href: 'https://arcx9.com', label: 'ArcX9 website' },
 ];
 
 export default function Games() {
@@ -43,16 +40,7 @@ export default function Games() {
       </section>
 
       <section className="shell games-list" aria-label="Games">
-        <article className="product-feature" data-reveal>
-          <div className="product-info">
-            <span className="product-tag">COMING TO ANDROID</span>
-            <h3>Squeaky <span>Bat</span></h3>
-            <p>You are a tiny bat in a dark cave. Squeak to see the walls for a moment, find the crystal and fly to the exit. But every monster your squeak touches wakes up.</p>
-            <div className="product-points"><span>60 caves</span><span>3 worlds</span><span>Free, with ads</span><span>Plays offline</span></div>
-            <a className="button button-primary" href={squeakyBatUrl} data-magnetic>See the game <span aria-hidden="true">→</span></a>
-          </div>
-          <div className="games-art"><div className="phone-glow" /><Image src={icon} alt="The Squeaky Bat icon: a purple bat with big yellow eyes" width={192} height={192} unoptimized /></div>
-        </article>
+        <SqueakyBatCard />
       </section>
     </main>
     <footer className="footer">

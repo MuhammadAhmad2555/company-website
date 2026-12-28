@@ -2,6 +2,8 @@ import Navigation from './navigation';
 import { Wordmark } from './brand';
 import Motion from './motion';
 import HeroScene from './scene';
+import SqueakyBatCard from './games/squeaky-bat-card';
+import Tabs from './tabs';
 import Words from './words';
 
 type IconName =
@@ -175,131 +177,128 @@ export default function Home() {
       <section className="section shell" id="products">
         <div className="section-kicker" data-reveal><span>03</span><i /> APPLICATIONS</div>
         <div className="section-heading">
-          <h2 data-reveal>Products we ship <em>ourselves.</em></h2>
-          <p data-reveal style={{ '--d': '.15s' } as React.CSSProperties}>We hold ourselves to the same standard we sell — here is the proof, live on both app stores.</p>
+          <h2 data-reveal>See what we have <em>built.</em></h2>
+          <p data-reveal style={{ '--d': '.15s' } as React.CSSProperties}>Our own apps and games, and the websites we make for clients. Choose a category.</p>
         </div>
+        <Tabs label="Application categories" tabs={[
+          { id: 'apps', label: 'Apps', content: (
+            <div className="product-feature" data-reveal>
+              <div className="product-info">
+                <span className="product-tag"><Icon name="lock" size={12} /> FLAGSHIP APP · LIVE NOW</span>
+                <h3>KyberQ —<br /><span>post-quantum vault.</span></h3>
+                <p>
+                  Hide photos and encrypt files in a private vault secured by <b>Kyber512 post-quantum
+                  encryption</b>, biometrics, and PIN. Everything stays on your device — no cloud, no
+                  account, no exceptions.
+                </p>
+                <div className="product-points">
+                  <span>Kyber512 encryption</span>
+                  <span>Secret second vault</span>
+                  <span>Intruder detection</span>
+                  <span>9 languages</span>
+                  <span>Zero cloud</span>
+                </div>
+                <div className="store-row">
+                  <a className="store-badge" href="https://apps.apple.com/pk/app/kyberq/id6772250439" target="_blank" rel="noopener noreferrer" aria-label="Download KyberQ on the App Store">
+                    <AppleIcon />
+                    <span><small>Download on the</small><b>App Store</b></span>
+                  </a>
+                  <a className="store-badge" href="https://play.google.com/store/apps/details?id=com.ark.kyberq" target="_blank" rel="noopener noreferrer" aria-label="Get KyberQ on Google Play">
+                    <PlayIcon />
+                    <span><small>Get it on</small><b>Google Play</b></span>
+                  </a>
+                  <a className="product-site" href="https://kyberquantum.site/" target="_blank" rel="noopener noreferrer">
+                    kyberquantum.site <Icon name="arrow" size={14} />
+                  </a>
+                </div>
+              </div>
 
-        <div className="product-feature" data-reveal>
-          <div className="product-info">
-            <span className="product-tag"><Icon name="lock" size={12} /> FLAGSHIP APP · LIVE NOW</span>
-            <h3>KyberQ —<br /><span>post-quantum vault.</span></h3>
-            <p>
-              Hide photos and encrypt files in a private vault secured by <b>Kyber512 post-quantum
-              encryption</b>, biometrics, and PIN. Everything stays on your device — no cloud, no
-              account, no exceptions.
-            </p>
-            <div className="product-points">
-              <span>Kyber512 encryption</span>
-              <span>Secret second vault</span>
-              <span>Intruder detection</span>
-              <span>9 languages</span>
-              <span>Zero cloud</span>
-            </div>
-            <div className="store-row">
-              <a className="store-badge" href="https://apps.apple.com/pk/app/kyberq/id6772250439" target="_blank" rel="noopener noreferrer" aria-label="Download KyberQ on the App Store">
-                <AppleIcon />
-                <span><small>Download on the</small><b>App Store</b></span>
-              </a>
-              <a className="store-badge" href="https://play.google.com/store/apps/details?id=com.ark.kyberq" target="_blank" rel="noopener noreferrer" aria-label="Get KyberQ on Google Play">
-                <PlayIcon />
-                <span><small>Get it on</small><b>Google Play</b></span>
-              </a>
-              <a className="product-site" href="https://kyberquantum.site/" target="_blank" rel="noopener noreferrer">
-                kyberquantum.site <Icon name="arrow" size={14} />
-              </a>
-            </div>
-          </div>
-
-          <div className="phone-stage" aria-hidden="true">
-            <div className="phone-glow" />
-            <div className="phone">
-              <div className="phone-notch" />
-              <div className="phone-screen">
-                <div className="phone-ui">
-                  <span className="phone-lock"><Icon name="lock" size={22} /></span>
-                  <h5>KyberQ Vault</h5>
-                  <small>KYBER512 · SECURED</small>
-                  <div className="phone-albums">
-                    <span className="phone-album"><i>◆</i>Photos</span>
-                    <span className="phone-album"><i>◆</i>Documents</span>
-                    <span className="phone-album"><i>◆</i>Secret</span>
-                    <span className="phone-album"><i>◆</i>Backups</span>
+              <div className="phone-stage" aria-hidden="true">
+                <div className="phone-glow" />
+                <div className="phone">
+                  <div className="phone-notch" />
+                  <div className="phone-screen">
+                    <div className="phone-ui">
+                      <span className="phone-lock"><Icon name="lock" size={22} /></span>
+                      <h5>KyberQ Vault</h5>
+                      <small>KYBER512 · SECURED</small>
+                      <div className="phone-albums">
+                        <span className="phone-album"><i>◆</i>Photos</span>
+                        <span className="phone-album"><i>◆</i>Documents</span>
+                        <span className="phone-album"><i>◆</i>Secret</span>
+                        <span className="phone-album"><i>◆</i>Backups</span>
+                      </div>
+                      <div className="phone-keys">
+                        <i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i /><i>0</i><i>⌫</i>
+                      </div>
+                    </div>
                   </div>
-                  <div className="phone-keys">
-                    <i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i /><i>0</i><i>⌫</i>
+                </div>
+                <div className="orbit-chip chip-1"><Icon name="shield" size={16} /><span>Post-quantum<small>Kyber512 hybrid</small></span></div>
+                <div className="orbit-chip chip-2"><Icon name="eye" size={16} /><span>Biometric + PIN<small>Face ID unlock</small></span></div>
+                <div className="orbit-chip chip-3"><Icon name="cloud" size={16} /><span>100% on-device<small>No cloud, ever</small></span></div>
+              </div>
+            </div>
+          ) },
+          { id: 'websites', label: 'Websites', content: (
+            <div className="sites-grid" data-stagger>
+              <a className="site-card featured" href="https://estatelineproperties.com" target="_blank" rel="noopener noreferrer" data-tilt>
+                <div className="site-shot">
+                  <div className="site-chrome"><i /><i /><i /><b>estatelineproperties.com</b></div>
+                  <div className="site-body estate-shot">
+                    <div className="estate-nav">
+                      <span className="estate-logo">Estate <em>Line</em></span>
+                      <span className="estate-links"><i>Home</i><i>Listings</i><i>About</i><i>Contact</i></span>
+                      <span className="estate-book">Book a Visit</span>
+                    </div>
+                    <div className="estate-hero">
+                      <span className="estate-eyebrow">TRUSTED REAL ESTATE · SINCE 2001</span>
+                      <span className="estate-title">Find your home<br />in the last light of <em>dusk.</em></span>
+                      <div className="estate-ctas"><span>Explore Listings</span><span>Talk to an Agent</span></div>
+                    </div>
+                    <div className="estate-search">
+                      <div><small>MAIN AREA</small><b>All areas</b></div>
+                      <div><small>TYPE</small><b>All types</b></div>
+                      <div><small>BUDGET</small><b>Any budget</b></div>
+                      <span>Search</span>
+                    </div>
                   </div>
                 </div>
-              </div>
+                <div className="site-info featured-info">
+                  <span className="live-badge"><span className="status-dot" /> LIVE PROJECT</span>
+                  <h3>EstateLine Properties</h3>
+                  <p>A real estate platform showcasing live client projects, property listings, and a property blog — built for search and designed to sell.</p>
+                  <span className="featured-domain">ESTATELINEPROPERTIES.COM</span>
+                </div>
+              </a>
+              {siteShowcase.map((site) => (
+                <article className="site-card" key={site.title} data-tilt>
+                  <div className="site-shot">
+                    <div className="site-chrome"><i /><i /><i /><b>{site.domain}</b></div>
+                    <div className="site-body">
+                      <div className="site-hero-bar" style={{ background: site.accent }}><i /><i /></div>
+                      <div className="site-rows"><i /><i /><i /></div>
+                    </div>
+                  </div>
+                  <div className="site-info">
+                    <div><h3>{site.title}</h3><p>{site.text}</p></div>
+                  </div>
+                </article>
+              ))}
+              <a className="site-card cta" href="#contact">
+                <div><h3>Your website could be next.</h3>
+                <p>Tell us what you are building — we will design and ship it end-to-end.</p></div>
+                <span className="button button-primary">Get a quote <Icon name="arrow" size={15} /></span>
+              </a>
             </div>
-            <div className="orbit-chip chip-1"><Icon name="shield" size={16} /><span>Post-quantum<small>Kyber512 hybrid</small></span></div>
-            <div className="orbit-chip chip-2"><Icon name="eye" size={16} /><span>Biometric + PIN<small>Face ID unlock</small></span></div>
-            <div className="orbit-chip chip-3"><Icon name="cloud" size={16} /><span>100% on-device<small>No cloud, ever</small></span></div>
-          </div>
-        </div>
-      </section>
-
-      {/* ================= WEBSITES ================= */}
-      <section className="section shell" id="websites">
-        <div className="section-kicker" data-reveal><span>04</span><i /> WEBSITES</div>
-        <div className="section-heading">
-          <h2 data-reveal>Websites that work as hard <em>as they look.</em></h2>
-          <p data-reveal style={{ '--d': '.15s' } as React.CSSProperties}>From company sites to full platforms — engineered for speed, search, and conversion.</p>
-        </div>
-        <div className="sites-grid" data-stagger>
-          <a className="site-card featured" href="https://estatelineproperties.com" target="_blank" rel="noopener noreferrer" data-tilt>
-            <div className="site-shot">
-              <div className="site-chrome"><i /><i /><i /><b>estatelineproperties.com</b></div>
-              <div className="site-body estate-shot">
-                <div className="estate-nav">
-                  <span className="estate-logo">Estate <em>Line</em></span>
-                  <span className="estate-links"><i>Home</i><i>Listings</i><i>About</i><i>Contact</i></span>
-                  <span className="estate-book">Book a Visit</span>
-                </div>
-                <div className="estate-hero">
-                  <span className="estate-eyebrow">TRUSTED REAL ESTATE · SINCE 2001</span>
-                  <span className="estate-title">Find your home<br />in the last light of <em>dusk.</em></span>
-                  <div className="estate-ctas"><span>Explore Listings</span><span>Talk to an Agent</span></div>
-                </div>
-                <div className="estate-search">
-                  <div><small>MAIN AREA</small><b>All areas</b></div>
-                  <div><small>TYPE</small><b>All types</b></div>
-                  <div><small>BUDGET</small><b>Any budget</b></div>
-                  <span>Search</span>
-                </div>
-              </div>
-            </div>
-            <div className="site-info featured-info">
-              <span className="live-badge"><span className="status-dot" /> LIVE PROJECT</span>
-              <h3>EstateLine Properties</h3>
-              <p>A real estate platform showcasing live client projects, property listings, and a property blog — built for search and designed to sell.</p>
-              <span className="featured-domain">ESTATELINEPROPERTIES.COM</span>
-            </div>
-          </a>
-          {siteShowcase.map((site) => (
-            <article className="site-card" key={site.title} data-tilt>
-              <div className="site-shot">
-                <div className="site-chrome"><i /><i /><i /><b>{site.domain}</b></div>
-                <div className="site-body">
-                  <div className="site-hero-bar" style={{ background: site.accent }}><i /><i /></div>
-                  <div className="site-rows"><i /><i /><i /></div>
-                </div>
-              </div>
-              <div className="site-info">
-                <div><h3>{site.title}</h3><p>{site.text}</p></div>
-              </div>
-            </article>
-          ))}
-          <a className="site-card cta" href="#contact">
-            <div><h3>Your website could be next.</h3>
-            <p>Tell us what you are building — we will design and ship it end-to-end.</p></div>
-            <span className="button button-primary">Get a quote <Icon name="arrow" size={15} /></span>
-          </a>
-        </div>
+          ) },
+          { id: 'games', label: 'Games', content: <SqueakyBatCard /> },
+        ]} />
       </section>
 
       {/* ================= PROCESS ================= */}
       <section className="process section" id="process"><div className="shell">
-        <div className="section-kicker" data-reveal><span>05</span><i /> HOW WE WORK</div>
+        <div className="section-kicker" data-reveal><span>04</span><i /> HOW WE WORK</div>
         <div className="process-layout">
           <div className="process-lead" data-reveal>
             <h2>From idea to app store, <em>without the chaos.</em></h2>
@@ -320,7 +319,7 @@ export default function Home() {
       {/* ================= CONTACT ================= */}
       <section className="contact section shell" id="contact">
         <div className="contact-inner" data-reveal>
-          <div className="section-kicker"><span>06</span><i /> LET'S BUILD</div>
+          <div className="section-kicker"><span>05</span><i /> LET'S BUILD</div>
           <h2 style={{ marginTop: 36 }}>Have something<br /><em>worth building?</em></h2>
           <p>Apps, websites, security-hardened systems — tell us where you are headed and we will engineer the way there.</p>
           <div className="hero-actions">
@@ -342,6 +341,7 @@ export default function Home() {
           <a href="#services">Services</a>
           <a href="#products">Applications</a>
           <a href="#websites">Websites</a>
+          <a href="#games">Games</a>
           <a href="#contact">Contact</a>
         </div>
         <a className="back-top" href="#top" aria-label="Back to top" data-magnetic>↑</a>
